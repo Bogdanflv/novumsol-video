@@ -1,5 +1,5 @@
 {
- "synced": "2027-01-01",
+ "synced": "2027-01-02",
  "source": "https://novumsol.ro/wp-json/wc/store/v1/products",
  "logo": "logo.svg",
  "count": 276,
@@ -4670,31 +4670,53 @@
      "Azoxistrobin"
     ],
     "Perioada de aplicare": [
-     "În vegetație"
+     "În vegetație",
+     "Înainte de plantare / la plantare"
     ],
     "Cultură": [
+     "Ardei",
+     "Broccoli",
+     "Căpșun",
      "Cartofi",
+     "Castraveți",
      "Ceapă",
+     "Conopidă",
+     "Dovleac",
+     "Dovlecei",
+     "Fasole",
      "Grâu",
-     "Grâu dur",
-     "Legume",
-     "Mană",
+     "Mazăre",
      "Morcov",
      "Orz",
+     "Pepene",
+     "Pepiniere silvice",
+     "Plante ornamentale",
+     "Praz",
      "Rapiță",
      "Salata",
      "Secară",
      "Tomate",
      "Triticale",
-     "Usturoi",
+     "Varză",
+     "Varză de Bruxelles",
      "Vinete"
     ],
     "Boli combătute": [
      "Alternarioza",
      "Antracnoza",
      "Ascochitoza",
+     "Căderea plăntuțelor",
+     "Făinare",
+     "Fuzarioza",
+     "Helmintosporioza",
+     "Mană",
+     "Pătarea cafenie",
      "Pătarea reticulară",
      "Putregaiul alb",
+     "Putregaiul cenușiu",
+     "Putregaiul negru",
+     "Rhynchosporioză",
+     "Rizoctonioză",
      "Rugina",
      "Septorioza"
     ]
@@ -4707,8 +4729,8 @@
    "in_stock": true,
    "stock": "",
    "type": "simple",
-   "short_description": "ROUBAIX este un fungicid sistemic cu acțiune preventivă și curativă utilizat pentru combaterea unui spectru larg de boli la culturile de câmp și la unele culturi horticole.\nCompoziție:\nAzoxistrobin 250 g/l",
-   "description": "ROUBAIX®\nPrezentare generală\nROUBAIX® este un fungicid sistemic cu acțiune preventivă și curativă utilizat pentru combaterea unui spectru larg de boli la culturile de câmp și la unele culturi horticole. Produsul conține substanța activă azoxistrobin și poate fi integrat în programe de protecție fitosanitară pentru cereale, rapiță, cartof și alte culturi.\nFungicidul are acțiune sistemică și translaminară, fiind absorbit rapid în plantă și oferind protecție împotriva principalelor boli fungice ale culturilor agricole.\nCompoziție\nAzoxistrobin 250 g/l\nFormulare\nSC – suspensie concentrată\nMod de acțiune\nAzoxistrobin face parte din grupa strobilurinelor (FRAC 11) și acționează prin inhibarea respirației mitocondriale a ciupercilor patogene. Acest mecanism blochează producerea energiei în celulele fungice și oprește dezvoltarea miceliului și sporularea.\nProdusul are acțiune preventivă și curativă, protejând frunzele și organele plantelor împotriva infecțiilor fungice.\nCulturi omologate și boli combatute\nCereale păioase (grâu, orz, secară, triticale)\nBoli combatute:\nseptorioza frunzelor\nrugina cerealelor\npătarea reticulară\nalte boli foliare\nRapiță\nBoli combatute:\nalternarioză (Alternaria spp.)\nputregaiul alb (Sclerotinia sclerotiorum)\nCartof\nBoli combatute:\nalternarioză (Alternaria solani)\nLeguminoase (mazăre, fasole)\nBoli combatute:\nantracnoză\nascochitoză\nLegume și culturi horticole (exemple)\ntomate, vinete – botrytis și alte boli fungice\nceapă, usturoi – mană\nmorcov – alternarioză\nsalată – mană\nAceste utilizări reflectă spectrul larg de boli pentru care produsul este utilizat în programele de protecție a culturilor.\nTehnologie de aplicare\nROUBAIX® se aplică în timpul vegetației, preventiv sau la apariția primelor simptome de boală.\nVolum de soluție recomandat:\n200–600 l apă/ha.\nNumăr maxim de tratamente:\n1–2 aplicări pe sezon, în funcție de cultura tratată și presiunea bolilor.\nRestricții importante\nPentru prevenirea apariției rezistenței patogenilor se recomandă alternarea produsului cu fungicide din alte grupe chimice.\nProdusul este clasificat ca periculos pentru mediul acvatic cu efecte pe termen lung.",
+   "short_description": "Roubaix 1 L este un fungicid Albaugh cu azoxistrobin 250 g/L.\nPentru cereale, rapiță, cartof și culturi horticole, conform utilizărilor omologate în România. Consultați mai jos bolile combătute și condițiile pentru fiecare cultură.",
+   "description": "Roubaix 1 L este un fungicid Albaugh pentru culturi de câmp și culturi horticole, conform omologării din România. Conține azoxistrobin 250 g/L și are formulare SC (suspensie concentrată).\nUtilizările omologate pentru Roubaix 1 L\nDoza, perioada de aplicare și numărul de tratamente diferă în funcție de cultură. Folosiți produsul conform etichetei în limba română. Mai jos sunt utilizările din certificatul de omologare 879PC din 28.09.2023.\nRoubaix la cereale și rapiță\nGrâu. 0,75–1,0 L/ha. Maximum 2 tratamente la 14 zile, BBCH 30–69.\nȚinte: Alternaria spp., Fusarium spp., Erysiphe graminis, Puccinia recondita, Septoria tritici, Septoria nodorum și Pyrenophora tritici-repentis.\nOrz. 0,75–1,0 L/ha. Maximum 2 tratamente la 14 zile, BBCH 30–59.\nȚinte: Rhynchosporium secalis, Fusarium spp., Erysiphe graminis, Puccinia hordei și Pyrenophora teres.\nSecară. 0,75–1,0 L/ha. Maximum 2 tratamente la 14 zile, BBCH 30–69.\nȚinte: Rhynchosporium secalis și Puccinia recondita.\nTriticale. 0,75–1,0 L/ha. Maximum 2 tratamente la 14 zile, BBCH 30–69.\nȚinte: Rhynchosporium secalis, Fusarium spp., Erysiphe graminis, Puccinia recondita, Septoria tritici, Septoria nodorum și Pyrenophora tritici-repentis.\nPorumb, numai pentru producerea de sămânță. 0,75–1,0 L/ha. Maximum 1 tratament, BBCH 30–69.\nȚinte: Helminthosporium spp. și Puccinia sorghi.\nRapiță. 0,75–1,0 L/ha. Maximum 2 tratamente la 21 de zile, BBCH 60–69.\nȚinte: Alternaria brassicae, Sclerotinia sclerotiorum, Botrytis cinerea și Leptosphaeria maculans.\nCartof, morcov și legume din grupa cepei\nCartof în câmp, în vegetație. 0,75–1,0 L/ha. Maximum 3 tratamente la 7 zile, BBCH 21–91.\nȚinte: Alternaria spp.\nCartof în câmp, înainte de plantare sau la plantare. 3 L/ha, BBCH 00. Se aplică pe rând și se încorporează în sol.\nȚinte: Rhizoctonia solani.\nMorcov în câmp. 0,75–1,0 L/ha. Maximum 3 tratamente la 7 zile, BBCH 19–85.\nȚinte: Alternaria dauci și Erysiphe spp.\nArpagic, ceapă și ceapă verde în câmp. 0,75–1,0 L/ha și maximum 3 tratamente la fiecare dintre cele trei culturi. La arpagic, intervalul este de 7–10 zile, BBCH 13–50. La ceapă, intervalul este de 7 zile, BBCH 14–48. La ceapă verde, intervalul este de 10 zile, BBCH 14–48.\nȚinte: Sclerotinia cepivorum, Puccinia allii, Cladosporium allii-porri, Peronospora destructor și Alternaria porri.\nPraz în câmp. 0,75–1,0 L/ha. Maximum 2 tratamente la 14 zile, BBCH 14–48.\nȚinte: Alternaria porri, Phytophthora porri, Cladosporium allii-porri și Puccinia allii.\nTomate, ardei, vinete și cucurbitacee\nTomate în câmp și în spații protejate. 0,75–1,0 L/ha. Maximum 3 tratamente la 7 zile, BBCH 51–88.\nȚinte: Alternaria spp., Leveillula taurica, Phytophthora infestans și Cladosporium spp.\nArdei în câmp și în spații protejate. 0,75–1,0 L/ha. Maximum 2 tratamente la 7 zile, BBCH 51–88.\nȚinte: Alternaria capsici annui, Alternaria solani, Leveillula taurica, Sclerotinia sclerotiorum și Botrytis cinerea.\nVinete în câmp și în spații protejate. 0,75–1,0 L/ha. Maximum 3 tratamente la 7 zile, BBCH 51–88.\nȚinte: Alternaria solani, Leveillula taurica și Phytophthora infestans.\nCastraveți în câmp și în spații protejate. 0,75–1,0 L/ha. Maximum 3 tratamente la 10 zile, BBCH 19–88.\nȚinte: Erysiphe spp., Oidiopsis spp., Sphaerotheca fuliginea și Pseudoperonospora cubensis.\nDovleac și dovlecei în câmp și în spații protejate. 0,75–1,0 L/ha. Maximum 3 tratamente la 10 zile, BBCH 16–88.\nȚinte: Colletotrichum lagenarium, Erysiphe cichoracearum, Cladosporium cucumerinum și Peronospora spp.\nPepene galben și pepene verde în câmp și în spații protejate. 0,75–1,0 L/ha. Maximum 3 tratamente la 10 zile, BBCH 19–88.\nȚinte: Erysiphe cichoracearum și Sphaerotheca fuliginea.\nVarză, broccoli, conopidă și salată\nVarză în câmp și în spații protejate. 0,75–1,0 L/ha. Maximum 2 tratamente la 12 zile, BBCH 16–49.\nȚinte: Alternaria brassicicola, Botrytis cinerea și Albugo candida.\nVarză de Bruxelles în câmp și în spații protejate. 0,75–1,0 L/ha. Maximum 2 tratamente la 12 zile, BBCH 16–49.\nȚinte: Alternaria brassicae și Albugo candida.\nBroccoli. 0,75–1,0 L/ha. Maximum 3 tratamente la 12 zile, BBCH 16–49.\nȚinte: Alternaria brassicae și Albugo candida.\nConopidă în câmp și în spații protejate. 0,75–1,0 L/ha. Maximum 2 tratamente la 12 zile, BBCH 16–49.\nȚinte: Albugo candida, Alternaria brassicae și Botrytis cinerea.\nSalată în câmp și în spații protejate. 0,75–1,0 L/ha. Maximum 2 tratamente la 7 zile, BBCH 14–49.\nȚinte: Erysiphe spp., Bremia lactucae, Sclerotinia sclerotiorum, Botrytis cinerea și Rhizoctonia solani.\nLeguminoase și căpșun\nFasole în câmp. 0,75–1,0 L/ha. Maximum 2 tratamente la 14 zile, BBCH 21–72.\nȚinte: Ascochyta spp., Colletotrichum lindemuthianum, Sclerotinia sclerotiorum, Botrytis cinerea și Uromyces viciae-fabae.\nMazăre în câmp. 0,75–1,0 L/ha. Maximum 2 tratamente la 14 zile, BBCH 51–69.\nȚinte: Ascochyta pisi, Peronospora viciae, Botrytis cinerea și Mycosphaerella pinodes.\nCăpșun în spații protejate. 0,75–1,0 L/ha. Maximum 3 tratamente la 7 zile, BBCH 55–89.\nȚinte: Sphaerotheca macularis și Colletotrichum acutatum.\nPlante ornamentale și pepiniere silvice\nPlante ornamentale în câmp și în spații protejate, în vegetație. 0,8–1,0 L/ha. Maximum 2 tratamente în a doua parte a perioadei de vegetație.\nȚinte: Microsphaera spp., Podosphaera xanthii, Puccinia horiana, Sphaerotheca pannosa, Albugo candida, Alternaria spp., Ascochyta sp., Botrytis cinerea, Cladosporium spp., Colletotrichum spp., Glomerella cingulata, Peronospora spp., Phoma spp., Phytophthora infestans, Plasmopara spp., Septoria spp., Pythium spp. și Stemphylium spp.\nPlante ornamentale în câmp și în spații protejate, prin încorporare. 3 L/ha. Maximum 1 tratament prin încorporare în sol, BBCH 00.\nȚinte: Rhizoctonia spp.\nPepiniere silvice. 0,8–1,0 L/ha. Maximum 2 tratamente în a doua parte a perioadei de vegetație.\nȚinte: Melampsora capraearum, Colletotrichum trifolii, Glomerella cingulata, Phoma spp., Septoria spp., Lophodermella concolor și Lophodermium pinastri.\nDocumentația pentru România\nConsultați tabelul ANF România, paginile 35–41 și fișa de produs Albaugh România. Descoperiți și celelalte fungicide din catalog.",
    "image": "images/6425.jpg",
    "image_src": "https://novumsol.ro/wp-content/uploads/2026/03/Fungicid-ROUBAIX-5-Litri-Azoxistrobin-Albaugh.jpg"
   },
@@ -9975,31 +9997,53 @@
      "Azoxistrobin"
     ],
     "Perioada de aplicare": [
-     "În vegetație"
+     "În vegetație",
+     "Înainte de plantare / la plantare"
     ],
     "Cultură": [
+     "Ardei",
+     "Broccoli",
+     "Căpșun",
      "Cartofi",
+     "Castraveți",
      "Ceapă",
+     "Conopidă",
+     "Dovleac",
+     "Dovlecei",
+     "Fasole",
      "Grâu",
-     "Grâu dur",
-     "Legume",
-     "Mană",
+     "Mazăre",
      "Morcov",
      "Orz",
+     "Pepene",
+     "Pepiniere silvice",
+     "Plante ornamentale",
+     "Praz",
      "Rapiță",
      "Salata",
      "Secară",
      "Tomate",
      "Triticale",
-     "Usturoi",
+     "Varză",
+     "Varză de Bruxelles",
      "Vinete"
     ],
     "Boli combătute": [
      "Alternarioza",
      "Antracnoza",
      "Ascochitoza",
+     "Căderea plăntuțelor",
+     "Făinare",
+     "Fuzarioza",
+     "Helmintosporioza",
+     "Mană",
+     "Pătarea cafenie",
      "Pătarea reticulară",
      "Putregaiul alb",
+     "Putregaiul cenușiu",
+     "Putregaiul negru",
+     "Rhynchosporioză",
+     "Rizoctonioză",
      "Rugina",
      "Septorioza"
     ]
@@ -10012,8 +10056,8 @@
    "in_stock": true,
    "stock": "",
    "type": "simple",
-   "short_description": "ROUBAIX este un fungicid sistemic cu acțiune preventivă și curativă utilizat pentru combaterea unui spectru larg de boli la culturile de câmp și la unele culturi horticole.\nCompoziție:\nAzoxistrobin 250 g/l",
-   "description": "ROUBAIX®\nPrezentare generală\nROUBAIX® este un fungicid sistemic cu acțiune preventivă și curativă utilizat pentru combaterea unui spectru larg de boli la culturile de câmp și la unele culturi horticole. Produsul conține substanța activă azoxistrobin și poate fi integrat în programe de protecție fitosanitară pentru cereale, rapiță, cartof și alte culturi.\nFungicidul are acțiune sistemică și translaminară, fiind absorbit rapid în plantă și oferind protecție împotriva principalelor boli fungice ale culturilor agricole.\nCompoziție\nAzoxistrobin 250 g/l\nFormulare\nSC – suspensie concentrată\nMod de acțiune\nAzoxistrobin face parte din grupa strobilurinelor (FRAC 11) și acționează prin inhibarea respirației mitocondriale a ciupercilor patogene. Acest mecanism blochează producerea energiei în celulele fungice și oprește dezvoltarea miceliului și sporularea.\nProdusul are acțiune preventivă și curativă, protejând frunzele și organele plantelor împotriva infecțiilor fungice.\nCulturi omologate și boli combatute\nCereale păioase (grâu, orz, secară, triticale)\nBoli combatute:\nseptorioza frunzelor\nrugina cerealelor\npătarea reticulară\nalte boli foliare\nRapiță\nBoli combatute:\nalternarioză (Alternaria spp.)\nputregaiul alb (Sclerotinia sclerotiorum)\nCartof\nBoli combatute:\nalternarioză (Alternaria solani)\nLeguminoase (mazăre, fasole)\nBoli combatute:\nantracnoză\nascochitoză\nLegume și culturi horticole (exemple)\ntomate, vinete – botrytis și alte boli fungice\nceapă, usturoi – mană\nmorcov – alternarioză\nsalată – mană\nAceste utilizări reflectă spectrul larg de boli pentru care produsul este utilizat în programele de protecție a culturilor.\nTehnologie de aplicare\nROUBAIX® se aplică în timpul vegetației, preventiv sau la apariția primelor simptome de boală.\nVolum de soluție recomandat:\n200–600 l apă/ha.\nNumăr maxim de tratamente:\n1–2 aplicări pe sezon, în funcție de cultura tratată și presiunea bolilor.\nRestricții importante\nPentru prevenirea apariției rezistenței patogenilor se recomandă alternarea produsului cu fungicide din alte grupe chimice.\nProdusul este clasificat ca periculos pentru mediul acvatic cu efecte pe termen lung.",
+   "short_description": "Roubaix 5 L este un fungicid Albaugh cu azoxistrobin 250 g/L.\nPentru cereale, rapiță, cartof și culturi horticole, conform utilizărilor omologate în România. Consultați mai jos bolile combătute și condițiile pentru fiecare cultură.",
+   "description": "Roubaix 5 L este un fungicid Albaugh pentru culturi de câmp și culturi horticole, conform omologării din România. Conține azoxistrobin 250 g/L și are formulare SC (suspensie concentrată).\nUtilizările omologate pentru Roubaix 5 L\nDoza, perioada de aplicare și numărul de tratamente diferă în funcție de cultură. Folosiți produsul conform etichetei în limba română. Mai jos sunt utilizările din certificatul de omologare 879PC din 28.09.2023.\nRoubaix la cereale și rapiță\nGrâu. 0,75–1,0 L/ha. Maximum 2 tratamente la 14 zile, BBCH 30–69.\nȚinte: Alternaria spp., Fusarium spp., Erysiphe graminis, Puccinia recondita, Septoria tritici, Septoria nodorum și Pyrenophora tritici-repentis.\nOrz. 0,75–1,0 L/ha. Maximum 2 tratamente la 14 zile, BBCH 30–59.\nȚinte: Rhynchosporium secalis, Fusarium spp., Erysiphe graminis, Puccinia hordei și Pyrenophora teres.\nSecară. 0,75–1,0 L/ha. Maximum 2 tratamente la 14 zile, BBCH 30–69.\nȚinte: Rhynchosporium secalis și Puccinia recondita.\nTriticale. 0,75–1,0 L/ha. Maximum 2 tratamente la 14 zile, BBCH 30–69.\nȚinte: Rhynchosporium secalis, Fusarium spp., Erysiphe graminis, Puccinia recondita, Septoria tritici, Septoria nodorum și Pyrenophora tritici-repentis.\nPorumb, numai pentru producerea de sămânță. 0,75–1,0 L/ha. Maximum 1 tratament, BBCH 30–69.\nȚinte: Helminthosporium spp. și Puccinia sorghi.\nRapiță. 0,75–1,0 L/ha. Maximum 2 tratamente la 21 de zile, BBCH 60–69.\nȚinte: Alternaria brassicae, Sclerotinia sclerotiorum, Botrytis cinerea și Leptosphaeria maculans.\nCartof, morcov și legume din grupa cepei\nCartof în câmp, în vegetație. 0,75–1,0 L/ha. Maximum 3 tratamente la 7 zile, BBCH 21–91.\nȚinte: Alternaria spp.\nCartof în câmp, înainte de plantare sau la plantare. 3 L/ha, BBCH 00. Se aplică pe rând și se încorporează în sol.\nȚinte: Rhizoctonia solani.\nMorcov în câmp. 0,75–1,0 L/ha. Maximum 3 tratamente la 7 zile, BBCH 19–85.\nȚinte: Alternaria dauci și Erysiphe spp.\nArpagic, ceapă și ceapă verde în câmp. 0,75–1,0 L/ha și maximum 3 tratamente la fiecare dintre cele trei culturi. La arpagic, intervalul este de 7–10 zile, BBCH 13–50. La ceapă, intervalul este de 7 zile, BBCH 14–48. La ceapă verde, intervalul este de 10 zile, BBCH 14–48.\nȚinte: Sclerotinia cepivorum, Puccinia allii, Cladosporium allii-porri, Peronospora destructor și Alternaria porri.\nPraz în câmp. 0,75–1,0 L/ha. Maximum 2 tratamente la 14 zile, BBCH 14–48.\nȚinte: Alternaria porri, Phytophthora porri, Cladosporium allii-porri și Puccinia allii.\nTomate, ardei, vinete și cucurbitacee\nTomate în câmp și în spații protejate. 0,75–1,0 L/ha. Maximum 3 tratamente la 7 zile, BBCH 51–88.\nȚinte: Alternaria spp., Leveillula taurica, Phytophthora infestans și Cladosporium spp.\nArdei în câmp și în spații protejate. 0,75–1,0 L/ha. Maximum 2 tratamente la 7 zile, BBCH 51–88.\nȚinte: Alternaria capsici annui, Alternaria solani, Leveillula taurica, Sclerotinia sclerotiorum și Botrytis cinerea.\nVinete în câmp și în spații protejate. 0,75–1,0 L/ha. Maximum 3 tratamente la 7 zile, BBCH 51–88.\nȚinte: Alternaria solani, Leveillula taurica și Phytophthora infestans.\nCastraveți în câmp și în spații protejate. 0,75–1,0 L/ha. Maximum 3 tratamente la 10 zile, BBCH 19–88.\nȚinte: Erysiphe spp., Oidiopsis spp., Sphaerotheca fuliginea și Pseudoperonospora cubensis.\nDovleac și dovlecei în câmp și în spații protejate. 0,75–1,0 L/ha. Maximum 3 tratamente la 10 zile, BBCH 16–88.\nȚinte: Colletotrichum lagenarium, Erysiphe cichoracearum, Cladosporium cucumerinum și Peronospora spp.\nPepene galben și pepene verde în câmp și în spații protejate. 0,75–1,0 L/ha. Maximum 3 tratamente la 10 zile, BBCH 19–88.\nȚinte: Erysiphe cichoracearum și Sphaerotheca fuliginea.\nVarză, broccoli, conopidă și salată\nVarză în câmp și în spații protejate. 0,75–1,0 L/ha. Maximum 2 tratamente la 12 zile, BBCH 16–49.\nȚinte: Alternaria brassicicola, Botrytis cinerea și Albugo candida.\nVarză de Bruxelles în câmp și în spații protejate. 0,75–1,0 L/ha. Maximum 2 tratamente la 12 zile, BBCH 16–49.\nȚinte: Alternaria brassicae și Albugo candida.\nBroccoli. 0,75–1,0 L/ha. Maximum 3 tratamente la 12 zile, BBCH 16–49.\nȚinte: Alternaria brassicae și Albugo candida.\nConopidă în câmp și în spații protejate. 0,75–1,0 L/ha. Maximum 2 tratamente la 12 zile, BBCH 16–49.\nȚinte: Albugo candida, Alternaria brassicae și Botrytis cinerea.\nSalată în câmp și în spații protejate. 0,75–1,0 L/ha. Maximum 2 tratamente la 7 zile, BBCH 14–49.\nȚinte: Erysiphe spp., Bremia lactucae, Sclerotinia sclerotiorum, Botrytis cinerea și Rhizoctonia solani.\nLeguminoase și căpșun\nFasole în câmp. 0,75–1,0 L/ha. Maximum 2 tratamente la 14 zile, BBCH 21–72.\nȚinte: Ascochyta spp., Colletotrichum lindemuthianum, Sclerotinia sclerotiorum, Botrytis cinerea și Uromyces viciae-fabae.\nMazăre în câmp. 0,75–1,0 L/ha. Maximum 2 tratamente la 14 zile, BBCH 51–69.\nȚinte: Ascochyta pisi, Peronospora viciae, Botrytis cinerea și Mycosphaerella pinodes.\nCăpșun în spații protejate. 0,75–1,0 L/ha. Maximum 3 tratamente la 7 zile, BBCH 55–89.\nȚinte: Sphaerotheca macularis și Colletotrichum acutatum.\nPlante ornamentale și pepiniere silvice\nPlante ornamentale în câmp și în spații protejate, în vegetație. 0,8–1,0 L/ha. Maximum 2 tratamente în a doua parte a perioadei de vegetație.\nȚinte: Microsphaera spp., Podosphaera xanthii, Puccinia horiana, Sphaerotheca pannosa, Albugo candida, Alternaria spp., Ascochyta sp., Botrytis cinerea, Cladosporium spp., Colletotrichum spp., Glomerella cingulata, Peronospora spp., Phoma spp., Phytophthora infestans, Plasmopara spp., Septoria spp., Pythium spp. și Stemphylium spp.\nPlante ornamentale în câmp și în spații protejate, prin încorporare. 3 L/ha. Maximum 1 tratament prin încorporare în sol, BBCH 00.\nȚinte: Rhizoctonia spp.\nPepiniere silvice. 0,8–1,0 L/ha. Maximum 2 tratamente în a doua parte a perioadei de vegetație.\nȚinte: Melampsora capraearum, Colletotrichum trifolii, Glomerella cingulata, Phoma spp., Septoria spp., Lophodermella concolor și Lophodermium pinastri.\nDocumentația pentru România\nConsultați tabelul ANF România, paginile 35–41 și fișa de produs Albaugh România. Descoperiți și celelalte fungicide din catalog.",
    "image": "images/4653.jpg",
    "image_src": "https://novumsol.ro/wp-content/uploads/2026/03/Fungicid-ROUBAIX-5-Litri-Azoxistrobin-Albaugh.jpg"
   },
@@ -10149,21 +10193,15 @@
      "Postemergent"
     ],
     "Cultură": [
-     "Cânepă",
-     "Leindotter",
-     "Mac",
-     "Muștar",
-     "Rapiță",
      "Rapiță de toamnă",
      "Sfeclă de zahăr",
-     "Sfeclă furajeră",
-     "Tutun"
+     "Sfeclă furajeră"
     ],
     "Buruieni combătute": [
-     "Bromus",
+     "Avena fatua",
      "Iarba bărboasă",
      "Iarba vântului",
-     "Mohor",
+     "Monocotiledonate anuale",
      "Samulastră de cereale"
     ]
    },
@@ -10175,8 +10213,8 @@
    "in_stock": true,
    "stock": "",
    "type": "simple",
-   "short_description": "JUNIPER MAX 240 EC este un erbicid selectiv sistemic destinat combaterii buruienilor graminee anuale și a samulastrei de cereale din culturile dicotiledonate.\nSubstanta activa:\nCletodim 240 g/l",
-   "description": "JUNIPER® MAX 240 EC\nPrezentare generală\nJUNIPER® MAX 240 EC este un erbicid selectiv sistemic destinat combaterii buruienilor graminee anuale și a samulastrei de cereale din culturile dicotiledonate. Produsul se aplică postemergent și este absorbit rapid prin frunze, fiind translocat în întreaga plantă până la punctele de creștere, unde oprește dezvoltarea buruienilor sensibile.\nCreșterea buruienilor este inhibată la scurt timp după aplicare, iar simptomele apar treptat sub formă de îngălbenire și stagnare în creștere, urmate de uscarea completă a plantelor tratate.\nCompoziție\nCletodim 240 g/l\nFormulare\nEC – concentrat emulsionabil\nCertificat de omologare\nNr. 917PC / 07.03.2024\nMod de acțiune\nSubstanța activă cletodim aparține grupei erbicidelor inhibitoare ale enzimei ACCase (HRAC grupa 1). Aceasta blochează biosinteza acizilor grași în buruienile graminee, determinând oprirea creșterii și distrugerea țesuturilor meristematice.\nProdusul este absorbit rapid de frunze și translocat sistemic în rădăcini și în punctele de creștere ale buruienilor.\nCulturi omologate, buruieni și doze\nRapiță de toamnă\nBuruieni combătute: samulastră de cereale și graminee anuale\nDoza: 0,5 l/ha\nAplicare: postemergent, după răsărirea buruienilor (BBCH 10–30).\nSfeclă de zahăr și sfeclă furajeră\nBuruieni combătute: graminee anuale\nDoza: 0,75 l/ha\nAplicare: postemergent, după răsărirea buruienilor (BBCH 10–31).\nAlte culturi unde este utilizat\ntutun\ncânepă\nmuștar pentru sămânță\nmac\nleindotter\nPentru combaterea buruienilor graminee anuale.\nBuruieni combătute\nExemple de buruieni sensibile:\niarba bărboasă (Echinochloa crus-galli)\nmohor (Setaria spp.)\niarba vântului (Apera spica-venti)\nbromus (Bromus spp.)\nsamulastră de cereale\nAceste specii sunt sensibile la erbicidele antigramineice pe bază de cletodim.\nTehnologie de aplicare\nProdusul se aplică postemergent, când buruienile sunt în faze tinere de dezvoltare.\nPentru eficiență maximă, tratamentul trebuie efectuat când buruienile graminee se află în faza de creștere activă. Volumul de soluție recomandat este de aproximativ 200–400 l/ha.\nNumăr maxim de tratamente: 1 pe sezon.\nRestricții importante\nSe evită aplicarea pe culturi aflate în condiții de stres (secetă, temperaturi extreme sau atac puternic de boli).\nProdusul trebuie utilizat conform instrucțiunilor de pe etichetă pentru a evita apariția rezistenței buruienilor la erbicide.",
+   "short_description": "Erbicid selectiv, sistemic, cu aplicare postemergentă.\nLa sfecla de zahăr și sfecla furajeră combate buruienile monocotiledonate anuale omologate. La rapița de toamnă se aplică pentru samulastra de cereale.\nSubstanță activă: cletodim 240 g/L.",
+   "description": "Juniper Max 240 EC și utilizările autorizate\nJuniper Max 240 EC este un erbicid selectiv, sistemic, cu aplicare postemergentă. Este omologat în România pentru sfeclă de zahăr, sfeclă furajeră și rapiță de toamnă, în condițiile de mai jos.\nCompoziție și omologare\nSubstanță activă: cletodim 240 g/L.\nFormulare: concentrat emulsionabil (EC).\nCertificat de omologare: 917PC/07.03.2024.\nCulturi și utilizări omologate\nSfeclă de zahăr și sfeclă furajeră\nDoză: 0,75 L/ha. Aplicarea se face de la primele frunze vizibile până când frunzele culturii acoperă 10% din teren (BBCH 10–30).\nȚinte: buruieni monocotiledonate anuale. Lista ANF cuprinde Apera spica-venti, Echinochloa crus-galli, Setaria viridis, Lolium multiflorum, Avena fatua, Bromus sterilis, samulastră de cereale, Alopecurus myosuroides și Poa annua.\nRapiță de toamnă\nDoză: 0,5 L/ha. Aplicarea se face de la cotiledoanele complet desfăcute până înainte de alungirea tulpinii (BBCH 10–31).\nȚintă omologată: samulastra de cereale, în perioada de creștere activă.\nÎnainte de utilizare\nCuvânt de avertizare: Pericol. Respectă instrucțiunile și măsurile de protecție de pe eticheta în limba română.\nConsultă tabelul de utilizări din decizia ANF și pagina Albaugh România.\nVezi și categoria Erbicide.",
    "image": "images/4638.jpg",
    "image_src": "https://novumsol.ro/wp-content/uploads/2026/03/juniper-max-240-ec.jpg"
   },
